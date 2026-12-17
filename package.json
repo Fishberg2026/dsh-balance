@@ -1,6 +1,6 @@
 {
   "name": "dsh-balance-pill",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "private": true,
   "description": "Show the DeepSeek Platform wallet balance at the right end of the composer status line; hover for this session's estimated spend, priced from the official table",
   "repository": {
@@ -38,7 +38,7 @@
     "cost"
   ],
   "engines": {
-    "dsh": ">=0.2.0-rc.2 <0.2.3-0"
+    "dsh": ">=0.2.0-rc.2 <0.3.1-0"
   },
   "dsh": {
     "bundle": {
